@@ -1,0 +1,10 @@
+$:
+  vscode:
+    - runner:
+        tags: cnb:arch:amd64:gpu:L40
+      services:
+        - vscode
+      stages:
+        - name: 检查L40显卡
+          script: |
+            bash scripts/check_gpu.sh
